@@ -1,8 +1,8 @@
-# 🛡️ Fundamentos de Ciberseguridad
+# Fundamentos de Ciberseguridad
 
 ---
 
-## 1. Pilares y Conceptos Base
+## Pilares y Conceptos Base
 
 * **CIA Triad (Tríada CIA):** Modelo fundamental de la seguridad de la información utilizado para proteger datos y sistemas. Se basa en 3 pilares:
   * **Confidencialidad:** Garantiza que los datos sean accesibles únicamente para las personas autorizadas.
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Anatomía de un Ataque
+## Anatomía de un Ataque
 
 * **Attack Surface (Superficie de ataque):** Suma de todos los puntos vulnerables que existen en una infraestructura y que podrían ser aprovechados por un atacante. Muchas veces existen vulnerabilidades de las que la empresa aún no tiene conocimiento.
 * **Attack Vector (Vector de ataque):** La vía, camino o método específico a través del cual un atacante logra obtener acceso no autorizado a un sistema.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Estrategias y Principios de Defensa
+## Estrategias y Principios de Defensa
 
 * **Zero Trust (Confianza Cero):** Modelo de seguridad basado en la premisa de **"nunca confiar, siempre verificar"**, tanto dentro como fuera de la red. Exige verificación estricta para cada acceso, segmentación de redes en zonas y asumir que estar dentro de una red privada no garantiza seguridad.
 * **Least Privilege (Mínimo Privilegio):** Consiste en otorgar a los usuarios únicamente los permisos o roles estrictamente necesarios para realizar su trabajo. Si requieren permisos extra, se conceden de forma temporal. Esto reduce drásticamente la superficie de ataque.
@@ -45,7 +45,7 @@
 
 ---
 
-## 4. Gestión, Prevención y Respuesta
+## Gestión, Prevención y Respuesta
 
 * **Security Posture (Postura de seguridad):** Nivel de preparación de una organización para identificar, detectar y proteger sus activos. Se apoya en 4 puntos: inventario de activos, controles y políticas (cifrado, accesos), monitoreo/detección de anomalías y planes de respuesta y recuperación.
 * **Security Policy (Política de seguridad):** Conjunto de procesos, reglas, roles y responsabilidades que protegen la información frente a amenazas, generalmente estandarizados bajo marcos como la norma ISO.
